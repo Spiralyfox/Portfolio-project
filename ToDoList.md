@@ -3,7 +3,7 @@
 ## 1. Rédaction et finalisation des Preuves (Projets)
 *Comme mentionné sur ton portfolio : "Des projets sont en cours de rédaction".*
 
-- [ ] **Stage 2026 (BTS SIO 1)** : Rédiger la fiche de situation professionnelle.
+- [x] **Stage 2026 (BTS SIO 1)** : Rédiger la fiche de situation professionnelle.
 - [x] **Application Projet C# (Exercice)** : Rédiger sa page de présentation sur le portfolio web.
 - [x] **Deltacube (Développement)** : Rédiger sa page de présentation sur le portfolio web.
 - [x] **Site Bar à Chats (Exercice)** : Rédiger sa page de présentation sur le portfolio web.
