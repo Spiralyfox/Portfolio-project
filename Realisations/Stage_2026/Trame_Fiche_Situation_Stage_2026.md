@@ -50,7 +50,7 @@
 - [ ] **B1.3 Développer la présence en ligne :** 
 - [x] **B1.4 Travailler en mode projet :** Recueil du besoin avec le client, état des lieux de l'existant, suivi avec le maître de stage, documentation de chaque évolution.
 - [x] **B1.5 Mettre à disposition des utilisateurs un service informatique :** Recette complète, mise à jour validée sur une copie de la production, documentations utilisateur et administrateur.
-- [x] **B1.6 Organiser son développement professionnel :** Apprentissage de Laravel en autonomie, intervention sur l'IA devant l'équipe, lien avec ma veille technologique.
+- [x] **B1.6 Organiser son développement professionnel :** Découverte du fonctionnement global de Laravel en autonomie, intervention sur l'IA devant l'équipe, lien avec ma veille technologique.
 
 ### Bloc 2 : Conception et développement d'applications (SLAM)
 - [x] **B2.1 Concevoir et développer une solution applicative :** Tableau de bord, filtres dynamiques et administration des durées de validité en Laravel (MVC).
@@ -66,4 +66,4 @@
 ## 7. BILAN RÉFLEXIF ET AUTO-ÉVALUATION
 - **Points forts :** Prise en main rapide d'un code existant, solutions pensées pour être paramétrables plutôt que figées, documentation soignée pour les futurs développeurs.
 - **Axes d'amélioration :** Écrire des tests automatisés dès le début plutôt que des tests manuels en fin de stage. Mieux répartir la documentation tout au long du projet.
-- **Compétences professionnelles consolidées :** Laravel et MVC, modélisation de données évolutive, synchronisation de données entre systèmes, gestion des droits, communication avec un client et une équipe.
+- **Compétences professionnelles consolidées :** Fonctionnement global de Laravel et du modèle MVC, modélisation de données évolutive, synchronisation de données entre systèmes, gestion des droits, communication avec un client et une équipe.
