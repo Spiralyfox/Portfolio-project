@@ -15,4 +15,4 @@ Voici un aperçu du flux d'articles filtrés, sourcés et publiés sur mon portf
 
 ## 3. Lien de publication
 La veille complète et interactive est publiée et tenue à jour sur mon portfolio personnel :
-[https://portfolio.deltacube.fr/portfolio/vt-crypto-quantum/](https://portfolio.deltacube.fr/portfolio/vt-crypto-quantum/)
+[https://spiralyfox.fr/vt-crypto](https://spiralyfox.fr/vt-crypto)

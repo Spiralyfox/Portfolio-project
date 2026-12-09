@@ -15,7 +15,7 @@
 ## 3. DÉMARCHE ET ENVIRONNEMENT TECHNIQUE
 - **Environnement technologique mobilisé :**
   - Outils de veille : Google Alertes, Recherches personnelles
-  - Agrégation de contenu : Publication sur mon portfolio web (deltacube.fr)
+  - Agrégation de contenu : Publication sur mon portfolio web (spiralyfox.fr)
 - **Démarche suivie étape par étape :**
   1. Définition des mots-clés (Post-quantique, Blockchain, Vulnérabilité crypto...).
   2. Configuration des alertes automatisées (Google Alertes).

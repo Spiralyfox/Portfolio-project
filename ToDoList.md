@@ -5,11 +5,11 @@
 
 - [ ] **Stage 2026 (BTS SIO 1)** : Rédiger la fiche de situation professionnelle.
 - [x] **Application Projet C# (Exercice)** : Rédiger sa page de présentation sur le portfolio web.
-- [ ] **Deltacube (Développement)** : Rédiger sa page de présentation sur le portfolio web.
+- [x] **Deltacube (Développement)** : Rédiger sa page de présentation sur le portfolio web.
 - [x] **Site Bar à Chats (Exercice)** : Rédiger sa page de présentation sur le portfolio web.
 - [x] **Portfolio (Mode Projet Git/GitHub)** : Rédaction de la fiche et des preuves achevée.
 - [x] **GLPI (Exercices)** : Rédiger sa page de présentation sur le portfolio web.
-- [ ] **Veille technologique** : Réaliser et documenter une nouvelle veille sur les conséquences à l'échelle internationale des avancées de l'intelligence artificielle.
+- [x] **Veille technologique** : Réaliser et documenter une nouvelle veille sur les conséquences à l'échelle internationale des avancées de l'intelligence artificielle.
 
 ## 2. Validation du portefeuille BTS
 - [ ] Associer explicitement chaque projet à 1 ou plusieurs compétences du `DashBorad.md`.
