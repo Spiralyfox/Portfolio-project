@@ -14,7 +14,7 @@
 
 ## 3. DÉMARCHE ET ENVIRONNEMENT TECHNIQUE
 - **Technologies :** Java (mods Fabric), Skript, TypeScript (launcher de bureau), MySQL / MariaDB, serveur auto-hébergé sous Proxmox.
-- **Démarche :** des scripts Skript aux mods Java, puis un launcher qui installe le jeu et se met à jour seul ; un serveur de test avant chaque mise en production.
+- **Démarche :** des scripts Skript aux mods Java, puis un launcher qui installe le jeu et se met à jour seul. Un serveur de test avant chaque mise en production.
 - **Difficultés :** sécuriser un service ouvert au public (anti-triche, double authentification de l'équipe, adresse du serveur protégée) et garder les mises à jour fiables (mods signés et vérifiés).
 
 ## 4. RÔLE ET CONTRIBUTION PERSONNELLE

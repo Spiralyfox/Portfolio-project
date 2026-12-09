@@ -8,7 +8,7 @@
 - **Localisation / Organisation cliente :** CHU de Toulouse, Pôle Régional d'Enseignement et de Formation aux Métiers de la Santé (centre de formation multimédia). Maître de stage : Raphaël Plancade.
 
 ## 2. CONTEXTE ET OBJECTIFS
-- **Contexte organisationnel :** Le CHU doit suivre les formations obligatoires de ses agents. L'application interne Fondamentaux affichait déjà la complétion des formations de chaque utilisateur ; l'équipe voulait l'étendre pour les cadres.
+- **Contexte organisationnel :** Le CHU doit suivre les formations obligatoires de ses agents. L'application interne Fondamentaux affichait déjà la complétion des formations de chaque utilisateur. L'équipe voulait l'étendre pour les cadres.
 - **Problématique / Besoin exprimé :** Comment permettre à un cadre de suivre la progression de son équipe compétence par compétence, d'organiser des sessions et de savoir quelles formations doivent être renouvelées, avec un outil générique valable pour tous les métiers (soignants comme administratifs) ?
 - **Objectifs fixés :** Concevoir la partie statistiques et suivi : tableau de bord, filtres, durées de validité, synchronisation automatique des données, puis tester, migrer et documenter la mise à jour.
 
@@ -65,5 +65,5 @@
 
 ## 7. BILAN RÉFLEXIF ET AUTO-ÉVALUATION
 - **Points forts :** Prise en main rapide d'un code existant, solutions pensées pour être paramétrables plutôt que figées, documentation soignée pour les futurs développeurs.
-- **Axes d'amélioration :** Écrire des tests automatisés dès le début plutôt que des tests manuels en fin de stage ; mieux répartir la documentation tout au long du projet.
+- **Axes d'amélioration :** Écrire des tests automatisés dès le début plutôt que des tests manuels en fin de stage. Mieux répartir la documentation tout au long du projet.
 - **Compétences professionnelles consolidées :** Laravel et MVC, modélisation de données évolutive, synchronisation de données entre systèmes, gestion des droits, communication avec un client et une équipe.

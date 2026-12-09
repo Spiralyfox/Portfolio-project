@@ -54,5 +54,5 @@
 
 ## 7. BILAN RÉFLEXIF ET AUTO-ÉVALUATION
 - **Points forts :** Régularité sur la durée, sources variées et vérifiées, résumés qui expliquent l'enjeu plutôt que de recopier l'annonce.
-- **Axes d'amélioration :** Automatiser la collecte (flux RSS, alertes) pour gagner du temps sur le tri ; ajouter une courte synthèse par trimestre.
+- **Axes d'amélioration :** Automatiser la collecte (flux RSS, alertes) pour gagner du temps sur le tri. Ajouter une courte synthèse par trimestre.
 - **Compétences professionnelles consolidées :** Esprit critique face aux sources, compréhension des enjeux réglementaires et géopolitiques du numérique, capacité de synthèse. Cette veille m'a aussi servi en stage, lors d'une réunion d'équipe consacrée à l'IA.

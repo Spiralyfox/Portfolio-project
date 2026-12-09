@@ -2,7 +2,7 @@
 
 ## 1. Méthodologie et Outils
 La veille a été initiée le **13/02/2026** et se poursuit.
-Les informations viennent de la presse internationale et de sites officiels ; chaque événement retenu est vérifié, résumé, rangé dans un thème (régulation et traités, géopolitique et puces, sécurité, économie et énergie) et publié avec le lien vers sa source. Objectif : au moins deux événements marquants par mois.
+Les informations viennent de la presse internationale et de sites officiels. Chaque événement retenu est vérifié, résumé, rangé dans un thème (régulation et traités, géopolitique et puces, sécurité, économie et énergie) et publié avec le lien vers sa source. Objectif : au moins deux événements marquants par mois.
 
 ## 2. Résultats de la Veille (Extrait des publications)
 * **25/11/2026 - Golfe :** Le Qatar et les États-Unis signent un partenariat liant puces, infrastructures et minerais critiques.

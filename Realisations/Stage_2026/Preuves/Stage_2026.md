@@ -1,6 +1,6 @@
 # Preuves - Stage 2026 (CHU de Toulouse)
 
-L'application Fondamentaux est un outil interne du CHU : son code, ses écrans et ses données concernent le personnel et ne peuvent pas être publiés. Les preuves ci-dessous décrivent le travail réalisé ; les rapports hebdomadaires et le maître de stage peuvent en attester.
+L'application Fondamentaux est un outil interne du CHU : son code, ses écrans et ses données concernent le personnel et ne peuvent pas être publiés. Les preuves ci-dessous décrivent le travail réalisé. Les rapports hebdomadaires et le maître de stage peuvent en attester.
 
 ## 1. Analyse de l'existant
 - Installation du projet en local et procédure d'installation rédigée pour l'équipe.
@@ -10,10 +10,10 @@ L'application Fondamentaux est un outil interne du CHU : son code, ses écrans e
 ## 2. Fonctionnalités développées
 | Fonctionnalité | Ce qu'elle apporte |
 | --- | --- |
-| Tableau de bord | Une carte par formation avec le taux de complétion de l'équipe ; une vue par agent classée en non validées, à valider, en cours. |
+| Tableau de bord | Une carte par formation avec le taux de complétion de l'équipe. Une vue par agent classée en non validées, à valider, en cours. |
 | Filtres dynamiques | Trois onglets (Fondamentaux, formations en libre accès, compétences) qui n'affichent que les filtres utiles et se masquent quand ils sont vides. |
-| Durées de validité | Par formation, puis exceptions par métier, unité d'affectation et agent ; passage automatique à « À refaire » à l'échéance. |
-| Droits par périmètre | Hiérarchie Pôle → Centre de responsabilité → Service → UA ; un cadre peut élargir volontairement à son pôle. |
+| Durées de validité | Par formation, puis exceptions par métier, unité d'affectation et agent. Passage automatique à « À refaire » à l'échéance. |
+| Droits par périmètre | Hiérarchie Pôle → Centre de responsabilité → Service → UA. Un cadre peut élargir volontairement à son pôle. |
 | Exports Excel | Les 4 exports existants (global et par métier) conservés à l'identique, avec une interface mise au nouveau design. |
 
 ## 3. Données et synchronisation
